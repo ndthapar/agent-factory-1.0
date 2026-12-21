@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "example-task-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-06",
+  // nodejs_compat is on by default for compatibility_date >= 2026-08-04.
+  // Kept explicit so a future date rollback cannot silently drop node builtins.
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+
+  // Synthetic local resources. Keep deployment configuration outside Git.
+  "d1_databases": [
+    {
+      "binding": "CONTROL_DB",
+      "database_name": "example-control-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "sql/migrations"
+    }
+  ],
+
+  "r2_buckets": [{ "binding": "ARTIFACTS", "bucket_name": "example-artifacts" }],
+
+  "browser": { "binding": "BROWSER" },
+
+  "ai": { "binding": "AI" },
+
+  "analytics_engine_datasets": [
+    { "binding": "TOKEN_METRICS", "dataset": "example_usage" }
+  ],
+
+  "durable_objects": {
+    "bindings": [{ "name": "AGENT", "class_name": "FactoryAgent" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["FactoryAgent"] }],
+
+  "workflows": [
+    { "name": "example-task-workflow", "binding": "CONTROLLER", "class_name": "ControllerWorkflow" }
+  ],
+
+  // No production triggers, policy, contact details or store IDs in Git.
+  "triggers": { "crons": [] }
+}

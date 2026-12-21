@@ -1,0 +1,472 @@
+{
+  "title": "SWE-QA-Pro taxonomy reference",
+  "source": "https://arxiv.org/html/2603.16124v1",
+  "source_version": "arXiv 2603.16124v1, 17 March 2026",
+  "retrieved": "2026-09-11",
+  "attribution": "Songcheng Cai and coauthors, SWE-QA-Pro: A Representative Benchmark and Scalable Training Recipe for Repository-Level Code Understanding",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "adaptation": "Table 7 names and definitions joined by source row order to Table 9 identifiers and counts; blank parent labels expanded. Original Table 9 label variants retained separately. Table 8 intentions preserved. No difficulty or model assignment inferred.",
+  "categories": [
+    {
+      "id": "0.0",
+      "group": "Input / Parsing / Data Conversion",
+      "name": "Unicode / formatting / parsing / data validation",
+      "definition": "Character encoding, string normalization, and file format sanitization; focuses on correctness of raw text and low-level input structure.",
+      "statistics_label": "Unicode / formatting / parsing / data validation",
+      "question_count": 5
+    },
+    {
+      "id": "0.1",
+      "group": "Input / Parsing / Data Conversion",
+      "name": "SQL / structured grammar / templating engine",
+      "definition": "SQL syntax, AST grammars, and templating systems; covers grammar rules and templated string generation.",
+      "statistics_label": "SQL / structured grammar / templating Engine",
+      "question_count": 6
+    },
+    {
+      "id": "0.2",
+      "group": "Input / Parsing / Data Conversion",
+      "name": "CLI args / syntax / regex / command completion",
+      "definition": "Argument parsing, Bash/Zsh completion, and regex issues; applies when user input must be parsed or matched interactively.",
+      "statistics_label": "CLI args / syntax / regex / command completion",
+      "question_count": 8
+    },
+    {
+      "id": "0.3",
+      "group": "Input / Parsing / Data Conversion",
+      "name": "File import/export / metadata / sorting / recurrence",
+      "definition": "File loading, metadata extraction, sorting logic, and recurrence handling for structured data transfer.",
+      "statistics_label": "file import/export / metadata / sorting / recurrence",
+      "question_count": 6
+    },
+    {
+      "id": "1.0",
+      "group": "Data / Array / Image / Coordinate",
+      "name": "Data formats / FITS / Astropy / units / WCS",
+      "definition": "Scientific data formats and astronomy-specific coordinate systems, including units and world coordinate systems.",
+      "statistics_label": "data formats / FITS / Astropy / units / WCS",
+      "question_count": 4
+    },
+    {
+      "id": "1.1",
+      "group": "Data / Array / Image / Coordinate",
+      "name": "Pandas / parquet / datetime / Dask / table schema",
+      "definition": "Tabular data manipulation, schema handling, and time-indexed datasets.",
+      "statistics_label": "pandas / parquet / datetime / Dask / table schema",
+      "question_count": 5
+    },
+    {
+      "id": "1.2",
+      "group": "Data / Array / Image / Coordinate",
+      "name": "NumPy / Dask arrays / dtype / serialization / parallel",
+      "definition": "Numerical array operations, data types, chunking strategies, and array serialization.",
+      "statistics_label": "numpy / dask arrays / dtype / array serialization / parallel",
+      "question_count": 6
+    },
+    {
+      "id": "1.3",
+      "group": "Data / Array / Image / Coordinate",
+      "name": "Coordinate transform / image processing / IO / precision",
+      "definition": "Geometric transformations, image IO, and precision-sensitive numerical processing.",
+      "statistics_label": "coordinate transform / image processing / IO / numeric precision",
+      "question_count": 4
+    },
+    {
+      "id": "2.0",
+      "group": "Schema / Types / Validation / Static Analysis",
+      "name": "Protocol serialization / encoding / headers / API compatibility",
+      "definition": "Structured message formats and wire-level compatibility for APIs and protocols.",
+      "statistics_label": "protocol serialization / encoding / headers / API compatibility",
+      "question_count": 4
+    },
+    {
+      "id": "2.1",
+      "group": "Schema / Types / Validation / Static Analysis",
+      "name": "Dependency injection / config / attrs / API design",
+      "definition": "Software design patterns controlling configuration, object construction, and API structure.",
+      "statistics_label": "dependency injection / config / attrs / API design",
+      "question_count": 9
+    },
+    {
+      "id": "2.2",
+      "group": "Schema / Types / Validation / Static Analysis",
+      "name": "Dataclass / schema validation / enums / OpenAPI",
+      "definition": "Structured field validation, enum constraints, and OpenAPI specifications.",
+      "statistics_label": "dataclass / schema validation / enums / OpenAPI",
+      "question_count": 7
+    },
+    {
+      "id": "2.3",
+      "group": "Schema / Types / Validation / Static Analysis",
+      "name": "Type and attribute errors / initialization / CLI workflow",
+      "definition": "Runtime failures due to incorrect initialization, attribute access, or object lifecycle misuse.",
+      "statistics_label": "type and attribute errors / initialization / CLI workflow",
+      "question_count": 7
+    },
+    {
+      "id": "2.4",
+      "group": "Schema / Types / Validation / Static Analysis",
+      "name": "Type hints / mypy / typing system / code generation",
+      "definition": "Static typing, type checking, and auto-generated type stubs.",
+      "statistics_label": "type hints / mypy / typing system / code generation",
+      "question_count": 7
+    },
+    {
+      "id": "3.0",
+      "group": "Packaging / Dependency / Build",
+      "name": "Python version / imports / deprecation / conflicts",
+      "definition": "Import errors, deprecated APIs, and Python version compatibility issues.",
+      "statistics_label": "Python version / imports / deprecation / conflicts",
+      "question_count": 5
+    },
+    {
+      "id": "3.1",
+      "group": "Packaging / Dependency / Build",
+      "name": "Install / virtual env / OS / hardware / cloud deploy",
+      "definition": "Environment setup, package installation, OS and hardware requirements, and deployment.",
+      "statistics_label": "install / virtual env / OS / hardware requirements / cloud deploy",
+      "question_count": 5
+    },
+    {
+      "id": "3.2",
+      "group": "Packaging / Dependency / Build",
+      "name": "Artifacts / distribution format / repository management",
+      "definition": "Wheels, source distributions, repository layout, and post-install package state.",
+      "statistics_label": "artifacts / distribution format / repository management / post-install state",
+      "question_count": 4
+    },
+    {
+      "id": "3.3",
+      "group": "Packaging / Dependency / Build",
+      "name": "Extensibility / configuration framework / plugin architecture",
+      "definition": "Plugin discovery, extension mechanisms, and dynamic component loading.",
+      "statistics_label": "extensibility / configuration framework / plugin architecture",
+      "question_count": 9
+    },
+    {
+      "id": "4.0",
+      "group": "Docs / CI / Release / Workflow",
+      "name": "Version control / Docker / build cache",
+      "definition": "Git workflows, containerization strategies, and build cache management.",
+      "statistics_label": "version control / Docker / build cache",
+      "question_count": 4
+    },
+    {
+      "id": "4.1",
+      "group": "Docs / CI / Release / Workflow",
+      "name": "Release management / changelog / license / community",
+      "definition": "Release cycles, licensing policies, and community governance.",
+      "statistics_label": "release management / changelog / license / community",
+      "question_count": 4
+    },
+    {
+      "id": "4.2",
+      "group": "Docs / CI / Release / Workflow",
+      "name": "Documentation / MkDocs / user tutorials",
+      "definition": "Systems for generating and maintaining user-facing documentation.",
+      "statistics_label": "documentation / MkDocs / user tutorials",
+      "question_count": 4
+    },
+    {
+      "id": "4.3",
+      "group": "Docs / CI / Release / Workflow",
+      "name": "Async refactor / migration / logging / i18n",
+      "definition": "Large-scale refactoring, logging infrastructure, and internationalization.",
+      "statistics_label": "async refactor / migration / logging infra / i18n",
+      "question_count": 5
+    },
+    {
+      "id": "4.4",
+      "group": "Docs / CI / Release / Workflow",
+      "name": "CI pipelines / coverage / lint / GitHub Actions",
+      "definition": "Automated testing, linting, security checks, and CI execution.",
+      "statistics_label": "CI pipelines / coverage / lint / GitHub Actions / security checks",
+      "question_count": 8
+    },
+    {
+      "id": "5.0",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Asyncio / async context / resource cleanup",
+      "definition": "Coroutine scheduling, event loops, async contexts, and cooperative concurrency.",
+      "statistics_label": "asyncio / async context / resource cleanup",
+      "question_count": 7
+    },
+    {
+      "id": "5.1",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Multiprocessing / advanced runtime / heterogeneous compute",
+      "definition": "Process pools, CPU/GPU scheduling, and multi-backend execution.",
+      "statistics_label": "multiprocessing / advanced runtime / concurrency / heterogeneous compute",
+      "question_count": 7
+    },
+    {
+      "id": "5.2",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Runtime error handling / transactions / retry / logging",
+      "definition": "Exception handling, rollback mechanisms, and retry strategies.",
+      "statistics_label": "runtime error handling / DB transactions / retry / logging system",
+      "question_count": 8
+    },
+    {
+      "id": "5.3",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Threading / execution limits / scheduling / memory",
+      "definition": "OS-level threading, memory constraints, and timeout behavior.",
+      "statistics_label": "threading / execution limits / scheduling / memory / timeout",
+      "question_count": 5
+    },
+    {
+      "id": "5.4",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Connection lifecycle / protocol handling / failures",
+      "definition": "Socket errors, TLS issues, and low-level network failures.",
+      "statistics_label": "connection lifecycle / protocol handling / low-level failures",
+      "question_count": 4
+    },
+    {
+      "id": "5.5",
+      "group": "Runtime / Async / Errors / Resources",
+      "name": "Parallel execution / distributed frameworks / task graphs",
+      "definition": "Distributed execution models such as Ray or Dask.",
+      "statistics_label": "parallel execution / distributed frameworks / task graphs",
+      "question_count": 4
+    },
+    {
+      "id": "6.0",
+      "group": "Build Env / Testing / Toolchain",
+      "name": "File paths / filesystem / permissions / env config",
+      "definition": "OS-level filesystem configuration and environment-dependent behavior.",
+      "statistics_label": "file paths / filesystem permissions / symlinks / env config / cache system",
+      "question_count": 8
+    },
+    {
+      "id": "6.1",
+      "group": "Build Env / Testing / Toolchain",
+      "name": "Unit testing / mocking / test automation",
+      "definition": "Test frameworks, mocks, and automated verification pipelines.",
+      "statistics_label": "unit testing / mocking / test automation",
+      "question_count": 5
+    },
+    {
+      "id": "6.2",
+      "group": "Build Env / Testing / Toolchain",
+      "name": "Build pipeline / doc building / Sphinx / provisioning",
+      "definition": "Automated build systems, documentation compilation, and provisioning.",
+      "statistics_label": "build pipeline / doc building / Sphinx / cloud provisioning",
+      "question_count": 5
+    },
+    {
+      "id": "6.3",
+      "group": "Build Env / Testing / Toolchain",
+      "name": "Compiler toolchain / cross-compile / static analysis",
+      "definition": "Compiler behavior, environment variables, and code quality analysis.",
+      "statistics_label": "compiler toolchain / cross-compile / env vars / code quality analysis",
+      "question_count": 6
+    },
+    {
+      "id": "7.0",
+      "group": "API / Cloud / Auth / Network",
+      "name": "API integration / SDK / performance / DB",
+      "definition": "External API usage, SDK integration, and performance considerations.",
+      "statistics_label": "API integration / sync / performance / DB / SDK",
+      "question_count": 7
+    },
+    {
+      "id": "7.1",
+      "group": "API / Cloud / Auth / Network",
+      "name": "Media download / playlist / metadata / proxy",
+      "definition": "Media fetching, metadata extraction, and proxy configuration.",
+      "statistics_label": "media download / playlist / metadata / client-side proxy config",
+      "question_count": 5
+    },
+    {
+      "id": "7.2",
+      "group": "API / Cloud / Auth / Network",
+      "name": "Auth systems / deployment / cloud plugins",
+      "definition": "Authentication services and cloud runtime behavior.",
+      "statistics_label": "auth systems / deployment / extension plugins / cloud services",
+      "question_count": 5
+    },
+    {
+      "id": "7.3",
+      "group": "API / Cloud / Auth / Network",
+      "name": "AWS / Azure / Kubernetes / IAM",
+      "definition": "Infrastructure orchestration and cloud security policies.",
+      "statistics_label": "AWS / Azure / K8s / container security / IAM policy",
+      "question_count": 4
+    },
+    {
+      "id": "7.4",
+      "group": "API / Cloud / Auth / Network",
+      "name": "Reverse proxy / routing / websocket / CDN",
+      "definition": "URL routing, real-time transport, and CDN integration.",
+      "statistics_label": "reverse proxy / URL routing / websocket / CDN / streaming",
+      "question_count": 5
+    },
+    {
+      "id": "7.5",
+      "group": "API / Cloud / Auth / Network",
+      "name": "OAuth / JWT / SSL / access control",
+      "definition": "Token-based authentication, certificates, and session lifecycle.",
+      "statistics_label": "OAuth / JWT / SSL / access control / user sessions/ token lifecycle",
+      "question_count": 4
+    },
+    {
+      "id": "8.0",
+      "group": "ML / Algorithms / Performance",
+      "name": "Tensors / training / GPU / experiment logging",
+      "definition": "Model training, GPU execution, and ML experiment management.",
+      "statistics_label": "tensors / training / GPU / ML experiment logging / tuning",
+      "question_count": 4
+    },
+    {
+      "id": "8.1",
+      "group": "ML / Algorithms / Performance",
+      "name": "ML visualization / Fourier / calibration",
+      "definition": "Analytical visualization and mathematical interpretation of models.",
+      "statistics_label": "ML analytical visualization / Fourier / ML animation / calibration",
+      "question_count": 4
+    },
+    {
+      "id": "8.2",
+      "group": "ML / Algorithms / Performance",
+      "name": "Time series / feature engineering / explainability",
+      "definition": "Feature extraction, behavioral analysis, and computational semantics.",
+      "statistics_label": "time series / feature engineering / explainability methods / behavioral analysis / computational semantics",
+      "question_count": 6
+    },
+    {
+      "id": "8.3",
+      "group": "ML / Algorithms / Performance",
+      "name": "Data parallel / compression / ML plugins",
+      "definition": "Distributed training and compressed data or model representations.",
+      "statistics_label": "data parallel / compression / ML plugin / indexing",
+      "question_count": 4
+    },
+    {
+      "id": "8.4",
+      "group": "ML / Algorithms / Performance",
+      "name": "Bayesian models / MCMC / statistics",
+      "definition": "Probabilistic modeling and uncertainty-aware inference.",
+      "statistics_label": "bayesian models / MCMC / statistics / reproducibility",
+      "question_count": 5
+    },
+    {
+      "id": "8.5",
+      "group": "ML / Algorithms / Performance",
+      "name": "ML APIs / metrics / optimization strategies",
+      "definition": "Model interfaces, evaluation metrics, and optimization behavior.",
+      "statistics_label": "ML APIs / decorators / metrics / optimization strategies",
+      "question_count": 5
+    },
+    {
+      "id": "9.0",
+      "group": "Visualization / UI / Rendering",
+      "name": "UI layout / CSS / markdown / frontend security",
+      "definition": "Layout, formatting, and security of user-facing content.",
+      "statistics_label": "UI layout / CSS / markdown / table extraction / frontend security",
+      "question_count": 4
+    },
+    {
+      "id": "9.1",
+      "group": "Visualization / UI / Rendering",
+      "name": "Plotting systems / widgets / maps / animation",
+      "definition": "Charts, interactive widgets, and UI animations.",
+      "statistics_label": "plotting systems / widgets / maps / UI animation / usability",
+      "question_count": 5
+    },
+    {
+      "id": "9.2",
+      "group": "Visualization / UI / Rendering",
+      "name": "Runtime UI config / permissions / uploads",
+      "definition": "UI customization, permission control, and file upload handling.",
+      "statistics_label": "runtime UI config / UI permission management / upload handling / customization / user-facing runtime extensibility",
+      "question_count": 4
+    },
+    {
+      "id": "9.3",
+      "group": "Visualization / UI / Rendering",
+      "name": "3D rendering / legends / color mapping",
+      "definition": "Rendering pipelines, color schemes, and legend formatting.",
+      "statistics_label": "3D rendering / legends / color mapping / visualization formatting",
+      "question_count": 4
+    }
+  ],
+  "question_intentions": [
+    {
+      "type": "What",
+      "name": "Architecture exploration",
+      "definition": "Identify components or structural organization of the system."
+    },
+    {
+      "type": "What",
+      "name": "Concept / Definition",
+      "definition": "Understand the meaning or semantics of code elements."
+    },
+    {
+      "type": "What",
+      "name": "Dependency tracing",
+      "definition": "Identify relationships or dependencies among code elements."
+    },
+    {
+      "type": "Why",
+      "name": "Design rationale",
+      "definition": "Explain why certain design decisions are made."
+    },
+    {
+      "type": "Why",
+      "name": "Purpose exploration",
+      "definition": "Understand the intended purpose of a function or component."
+    },
+    {
+      "type": "Why",
+      "name": "Performance",
+      "definition": "Understand performance considerations or trade-offs."
+    },
+    {
+      "type": "Where",
+      "name": "Data / Control-flow",
+      "definition": "Localize variables, data flow, or control statements."
+    },
+    {
+      "type": "Where",
+      "name": "Feature location",
+      "definition": "Identify where a specific feature is implemented."
+    },
+    {
+      "type": "Where",
+      "name": "Identifier location",
+      "definition": "Find where an identifier is defined or referenced."
+    },
+    {
+      "type": "How",
+      "name": "System design",
+      "definition": "Explain overall system behavior or execution workflow."
+    },
+    {
+      "type": "How",
+      "name": "Algorithm implementation",
+      "definition": "Understand algorithmic steps or logic implemented in code."
+    },
+    {
+      "type": "How",
+      "name": "API / Framework support",
+      "definition": "Show how APIs or frameworks are used within the system."
+    }
+  ],
+  "source_extracts": [
+    {
+      "file": "table-7.html",
+      "sha256": "24aea8997bdd9a034f74b66a6f0005c24ef7a9375f9162a13bf79128c50f55df"
+    },
+    {
+      "file": "table-8.html",
+      "sha256": "4793d0f922ceff5f927c3aac4ff83f99f00fdce3e327633668dcabc173cc0c60"
+    },
+    {
+      "file": "table-9.html",
+      "sha256": "2b4e2a785d3a9e96d1007cfe2e799957e8d6c699c1d9ae2115237136637258fe"
+    }
+  ]
+}
